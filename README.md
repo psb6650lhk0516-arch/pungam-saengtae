@@ -6,4 +6,4 @@
 - 전화: 062-652-2679
 - 홈페이지: https://psb6650lhk0516-arch.github.io/pungam-saengtae/
 
-이 저장소의 `index.html` 한 파일이 홈페이지 본문이며, 사진·영상 4개 파일과 함께 GitHub Pages로 게시됩니다.
+이 저장소의 `index.html` 한 파일이 홈페이지 본문이며, `photos/`의 매장 사진과 영상 파일과 함께 GitHub Pages로 게시됩니다.
