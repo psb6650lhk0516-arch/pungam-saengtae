@@ -14,7 +14,8 @@
 | --- | --- |
 | `photos/storefront.jpg` | 가게 외관(정면). 간판의 개인 휴대폰 번호는 가림 처리 |
 | `photos/store-guide.jpg` | 창문 안내문 — 영업시간·일요일 정상영업·한쪽 주차 |
-| `photos/interior.jpg` | 실내 홀과 단체룸 |
+| `photos/hall.jpg` | 홀 전경(넓은 입식 홀) |
+| `photos/interior.jpg` | 매장 안쪽·단체석 쪽 입식 테이블 |
 | `photos/table-set.jpg` · `yeolmu-banchan.jpg` · `saengtae-two.jpg` · `saengtae-bowl.jpg` · `saengtae-broth.jpg` · `saengtae-boiling.jpg` | 생태탕·한 상 차림 |
 
 사진에는 개인 휴대폰 번호가 나오지 않게 한다(2026-12-01 결정). 매장 번호 062-652-2679만 게시한다.
