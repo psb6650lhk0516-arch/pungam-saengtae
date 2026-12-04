@@ -4,6 +4,6 @@
 
 - 주소: 광주광역시 서구 풍금로27번길 7
 - 전화: 062-652-2679
-- 홈페이지: https://psb6650lhk0516-arch.github.io/pungam-saengtae/
+- 홈페이지: https://풍암생태야생태.kr
 
 이 저장소의 `index.html` 한 파일이 홈페이지 본문이며, `photos/`의 매장 사진과 영상 파일과 함께 GitHub Pages로 게시됩니다.
